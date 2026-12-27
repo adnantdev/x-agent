@@ -1,0 +1,23 @@
+[project]
+name = "x-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "adnancyber-he", email = "adnancyber90@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "crewai[litellm]>=1.15.54",
+    "crewai-tools>=1.15.54",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+x-agent = "x_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
